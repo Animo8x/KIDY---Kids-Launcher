@@ -1,0 +1,6 @@
+{
+  "name": "KIDY",
+  "description": "KIDY - Safe & Playful Kids Android Launcher with built-in Camera, Gallery, Drawing, Games, Browser, Music, Calculator, and PIN-protected Parental Controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
